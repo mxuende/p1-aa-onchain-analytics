@@ -1,0 +1,15 @@
+paymaster,n_userops,share_with_sender_to_paymaster_transfer,share_with_sender_to_designated_receiver,share_token_paid,paymaster_type,confidence,method_note
+0x000000000804ff442be7d200445362c46a008add,39847,0.0,0.00511958240269029,0.00511958240269029,sponsored,high,代币付费 0.5%（sender→paymaster 0.0%，sender→指定收款地址 0.5%）；≤5% 判 sponsored，≥80% 判 token_paid，其余 mixed
+0x1b41ffaca6450020e0e6c757db91fcbef327dce1,7130,0.0,0.0,0.0,sponsored,high,代币付费 0.0%（sender→paymaster 0.0%，sender→指定收款地址 0.0%）；≤5% 判 sponsored，≥80% 判 token_paid，其余 mixed
+0x2cc0c7981d846b9f2a16276556f6e8cb52bfb633,491093,0.0,0.2730134618086595,0.2730134618086595,mixed,medium,代币付费 27.3%（sender→paymaster 0.0%，sender→指定收款地址 27.3%）；≤5% 判 sponsored，≥80% 判 token_paid，其余 mixed
+0x4fd9098af9ddcb41da48a1d78f91f1398965addc,70524,0.0,0.7829391412852362,0.7829391412852362,mixed,medium,代币付费 78.3%（sender→paymaster 0.0%，sender→指定收款地址 78.3%）；≤5% 判 sponsored，≥80% 判 token_paid，其余 mixed
+0x5d0ae8cbad6a88eda0fbe5e916992f9aed417bbb,11375,0.0,0.15841758241758241,0.15841758241758241,mixed,medium,代币付费 15.8%（sender→paymaster 0.0%，sender→指定收款地址 15.8%）；≤5% 判 sponsored，≥80% 判 token_paid，其余 mixed
+0x6442f4729ee8c890d310ef92845d43184a12ee6a,122227,0.0,0.0,0.0,sponsored,high,代币付费 0.0%（sender→paymaster 0.0%，sender→指定收款地址 0.0%）；≤5% 判 sponsored，≥80% 判 token_paid，其余 mixed
+0x6666666666667849c56f2850848ce1c4da65c68b,70237,0.0,0.03479647479248829,0.03479647479248829,sponsored,high,代币付费 3.5%（sender→paymaster 0.0%，sender→指定收款地址 3.5%）；≤5% 判 sponsored，≥80% 判 token_paid，其余 mixed
+0x6c5626b9760c1d2adcc0bd10449186ad6d99b4ac,5388,0.0,0.47234595397178913,0.47234595397178913,mixed,medium,代币付费 47.2%（sender→paymaster 0.0%，sender→指定收款地址 47.2%）；≤5% 判 sponsored，≥80% 判 token_paid，其余 mixed
+0x777777777777aec03fd955926dbf81597e66834c,1796349,3.340108186104148e-06,0.9502991901907702,0.9503025302989564,token_paid,medium,代币付费 95.0%（sender→paymaster 0.0%，sender→指定收款地址 95.0%）；≤5% 判 sponsored，≥80% 判 token_paid，其余 mixed
+0x7a956fd329d0c616f2d1dde98bb35694f397df46,80446,0.9576610397036521,0.0,0.9576610397036521,token_paid,high,代币付费 95.8%（sender→paymaster 95.8%，sender→指定收款地址 0.0%）；≤5% 判 sponsored，≥80% 判 token_paid，其余 mixed
+0x7cea357b5ac0639f89f9e378a1f03aa5005c0a25,49141,0.0,0.012067316497425774,0.012067316497425774,sponsored,high,代币付费 1.2%（sender→paymaster 0.0%，sender→指定收款地址 1.2%）；≤5% 判 sponsored，≥80% 判 token_paid，其余 mixed
+0x888888888888ec68a58ab8094cc1ad20ba3d2402,366274,0.0,0.002175966626077745,0.002175966626077745,sponsored,high,代币付费 0.2%（sender→paymaster 0.0%，sender→指定收款地址 0.2%）；≤5% 判 sponsored，≥80% 判 token_paid，其余 mixed
+0x8b1f6cb5d062aa2ce8d581942bbb960420d875ba,45480,0.8639182058047493,0.0005716798592788039,0.8644898856640282,token_paid,high,代币付费 86.4%（sender→paymaster 86.4%，sender→指定收款地址 0.1%）；≤5% 判 sponsored，≥80% 判 token_paid，其余 mixed
+0x9ea4e12ba5549a5f47e953043480716437d5ec6a,51609,0.0,0.024588734523048307,0.024588734523048307,sponsored,high,代币付费 2.5%（sender→paymaster 0.0%，sender→指定收款地址 2.5%）；≤5% 判 sponsored，≥80% 判 token_paid，其余 mixed
