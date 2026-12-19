@@ -1,0 +1,4 @@
+role,base,n_total,n_labeled,share_labeled
+paymaster,userops（有 paymaster 的）,3307634,2800786,0.8467641824941937
+factory,account_deployments,180858,74512,0.41199172831724334
+bundler,bundles,4955314,0,0.0

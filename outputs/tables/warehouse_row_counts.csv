@@ -1,0 +1,14 @@
+table,n_rows
+userops,5206926
+account_deployments,180858
+revert_reasons,75989
+bundles,4955314
+token_transfers,12976634
+eth_price_daily,195
+tx_type_daily,975
+day_meta,195
+entity_labels,39
+userop_payment,5206926
+paymaster_receivers,86
+paymaster_types,165
+load_log,195

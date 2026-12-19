@@ -1,0 +1,26 @@
+metric,value,note
+n_bundlers,914,窗口内至少成功打包过一次的地址数
+n_failed_only_addresses,32,只发过失败 handleOps 交易的地址数
+n_failed_txs,3677,失败的 handleOps 交易数（含 failed_only 地址）
+hhi_bundler_address,107.4144751,按地址算的 bundler HHI（UserOp 笔数，0–10000）
+hhi_bundler_seq_fleet,2180.111739,只把有佐证的顺序编号子簇合并成一个单位后的 HHI
+hhi_bundler_cluster,3583.433878,把同前缀地址全部合并成簇后的 HHI（上限，仅作提示）
+top10_address_share,0.18939,前 10 个 bundler 地址的 UserOp 份额
+top_cluster_n_addresses,126,最大簇（0x4337…）的地址数
+top_cluster_share,0.595023,最大簇的 UserOp 份额
+top_cluster_profit_eth,-324.347739,最大簇的链上利润（ETH）
+top_cluster_profit_zero_fee_eth,-349.302927,最大簇在全部 bundler 垫付的打包上的链上利润
+top_cluster_median_top_paymaster_share,0.5681235,最大簇各地址'来自同一 paymaster 的 UserOp 占比'的中位数
+top_cluster_n_distinct_top_paymaster,4,最大簇各地址最常合作的 paymaster 有几种（越多越不像同一家）
+top_cluster_seq_fleet_n_addresses,43,最大簇里顺序编号子簇的地址数
+top_cluster_seq_fleet_share,0.461755,顺序编号子簇的 UserOp 份额
+top_cluster_seq_fleet_paymaster_agreement,0.976744186,顺序编号子簇里最常合作 paymaster 相同的地址比例
+share_bundlers_profitable,0.4846827133,链上利润为正的 bundler 地址比例
+share_userops_by_profitable_bundlers,0.426145,链上利润为正的 bundler 打包的 UserOp 份额
+share_bundlers_single_paymaster,0.7035010941,≥90% 的 UserOp 来自同一个 paymaster（含'无 paymaster'）的 bundler 地址比例
+profit_eth_total,-383.069184,全部地址链上利润合计（ETH，含失败交易）
+profit_usd_total,-889117.97,全部地址链上利润合计（美元，按当日 ETH 价格）
+profit_paid_eth_total,115.906652,按打包类型拆分：每笔都付了 gas 的打包
+profit_mixed_eth_total,-8.280668,按打包类型拆分：混合打包
+profit_zero_fee_eth_total,-489.84796,按打包类型拆分：全部 bundler 垫付的打包
+loss_failed_eth_total,-0.847208,按打包类型拆分：失败交易（只付手续费）

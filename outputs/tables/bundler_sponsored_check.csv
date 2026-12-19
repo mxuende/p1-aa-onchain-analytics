@@ -1,0 +1,6 @@
+metric,n_userops,share
+bundler_sponsored_userops,1465385,1.0
+sender_erc20_out_same_tx,1035488,0.7066320455034001
+sender_erc20_to_bundler,63,4.299211470023236e-05
+sender_stablecoin_to_fee_collector,36499,0.024907447530853666
+sender_pays_bundler_or_fee_collector,36562,0.0249504396455539

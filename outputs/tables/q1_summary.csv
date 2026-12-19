@@ -1,0 +1,20 @@
+metric,value,note
+userops_total,5206926,窗口内白名单 EntryPoint 的 UserOp 总数
+userop_success_rate,0.9777878541,success=true 的比例（按笔）
+senders_total,1130415,窗口内发过 UserOp 的 sender 数
+dau_mean_raw,14885.21026,日活（当天有成功 UserOp 的 sender）日均，原始
+dau_mean_excl_bots,14333.45641,日活日均，剔除疑似机器人
+dau_bot_share,0.03706725244,疑似机器人占日活（按天加总）的比例
+dau_mean_excl_bots_2026_06,9094.733333,6 月日活日均（剔除机器人）
+dau_mean_excl_bots_2026_11,17667.96667,11 月日活日均（剔除机器人）
+dau_7702_share_excl_bots_2026_11,0.7874609227,11 月日活中 7702 账户的占比（剔除机器人）
+new_smart_raw,180858,窗口内新部署的智能账户（原始）
+new_smart_excl_bots,101857,窗口内新部署的智能账户（剔除机器人）
+new_smart_excl_bots_from_jul,88130,7 月起新部署的智能账户（剔除机器人）
+new_7702_excl_bots_from_jul,738436,7 月起首次出现的 7702 账户（剔除机器人，即 7702 队列）
+ratio_7702_to_smart_new_from_jul,8.378940202,7 月起 7702 新账户 ÷ 新部署智能账户（都剔除机器人）
+type4_txs_total,4896387,全网 EIP-7702 type-4 交易总数（窗口内）
+ratio_type4_to_new_7702,5.925548034,type-4 交易数 ÷ 首次出现的 7702 账户数（原始，含 6 月）
+eoa_7702_senders,826318,按放宽后的规则（v0.8+ 或首笔在 type-4 交易里）识别的 EOA + 7702 sender 数
+eoa_7702_cohort_accounts,749560,能进留存队列的 7702 账户（7 月起首次出现）
+contract_table_miss_rate,0.01131827179,有 AccountDeployed 却不在合约部署表里的比例（合约表漏记率，7702 识别的误差来源之一）

@@ -1,0 +1,33 @@
+scope,version,month,hhi,total,top_factory,top_share,top_name
+monthly_active,raw,2026-06,4658.09,69796,0x5c328f3b5f117ffc693378a2c5b16c4f80f86295,0.660109,unlabeled 0x5c32…6295
+monthly_active,raw,2026-07,2234.76,39200,0x0000003b3e7b530b4f981ae80d9350392defef90,0.358699,unlabeled 0x0000…ef90
+monthly_active,raw,2026-08,983.46,21116,0x4e1dcf7ad4e460cfd30791ccc4f9c8a4f820ec67,0.182089,Safe（SafeProxyFactory v1.4.1）
+monthly_active,raw,2026-09,938.3,26475,0x0000003b3e7b530b4f981ae80d9350392defef90,0.179301,unlabeled 0x0000…ef90
+monthly_active,raw,2026-10,827.54,24675,0x4e1dcf7ad4e460cfd30791ccc4f9c8a4f820ec67,0.137589,Safe（SafeProxyFactory v1.4.1）
+monthly_active,raw,2026-11,929.68,24703,0x4e1dcf7ad4e460cfd30791ccc4f9c8a4f820ec67,0.181638,Safe（SafeProxyFactory v1.4.1）
+monthly_active,raw,2026-12,1103.53,11200,0x4e1dcf7ad4e460cfd30791ccc4f9c8a4f820ec67,0.177679,Safe（SafeProxyFactory v1.4.1）
+monthly_active,raw,ALL,1659.45,180451,0x5c328f3b5f117ffc693378a2c5b16c4f80f86295,0.323517,unlabeled 0x5c32…6295
+monthly_active,excl_bots,2026-06,1354.68,13694,0x5c328f3b5f117ffc693378a2c5b16c4f80f86295,0.258726,unlabeled 0x5c32…6295
+monthly_active,excl_bots,2026-07,1022.85,19819,0x4e1dcf7ad4e460cfd30791ccc4f9c8a4f820ec67,0.155911,Safe（SafeProxyFactory v1.4.1）
+monthly_active,excl_bots,2026-08,995.79,19788,0x4e1dcf7ad4e460cfd30791ccc4f9c8a4f820ec67,0.18683,Safe（SafeProxyFactory v1.4.1）
+monthly_active,excl_bots,2026-09,827.53,22823,0x5c328f3b5f117ffc693378a2c5b16c4f80f86295,0.154888,unlabeled 0x5c32…6295
+monthly_active,excl_bots,2026-10,849.92,22480,0x4e1dcf7ad4e460cfd30791ccc4f9c8a4f820ec67,0.149689,Safe（SafeProxyFactory v1.4.1）
+monthly_active,excl_bots,2026-11,1002.29,21042,0x4e1dcf7ad4e460cfd30791ccc4f9c8a4f820ec67,0.204781,Safe（SafeProxyFactory v1.4.1）
+monthly_active,excl_bots,2026-12,1099.67,10941,0x0000000000400cdfef5e2714e63d8040b700bc24,0.180239,Alchemy Light Account v2.0.0
+monthly_active,excl_bots,ALL,915.23,101465,0x4e1dcf7ad4e460cfd30791ccc4f9c8a4f820ec67,0.180762,Safe（SafeProxyFactory v1.4.1）
+new_accounts,raw,2026-06,4654.5,69844,0x5c328f3b5f117ffc693378a2c5b16c4f80f86295,0.659828,unlabeled 0x5c32…6295
+new_accounts,raw,2026-07,2342.48,35468,0x0000003b3e7b530b4f981ae80d9350392defef90,0.358182,unlabeled 0x0000…ef90
+new_accounts,raw,2026-08,1122.57,15814,0x4e1dcf7ad4e460cfd30791ccc4f9c8a4f820ec67,0.21873,Safe（SafeProxyFactory v1.4.1）
+new_accounts,raw,2026-09,918.81,18005,0x5c328f3b5f117ffc693378a2c5b16c4f80f86295,0.172008,unlabeled 0x5c32…6295
+new_accounts,raw,2026-10,934.67,17450,0x4e1dcf7ad4e460cfd30791ccc4f9c8a4f820ec67,0.161375,Safe（SafeProxyFactory v1.4.1）
+new_accounts,raw,2026-11,1049.76,17176,0x4e1dcf7ad4e460cfd30791ccc4f9c8a4f820ec67,0.188926,Safe（SafeProxyFactory v1.4.1）
+new_accounts,raw,2026-12,1200.6,7101,0x4e1dcf7ad4e460cfd30791ccc4f9c8a4f820ec67,0.223912,Safe（SafeProxyFactory v1.4.1）
+new_accounts,raw,ALL,1653.92,180858,0x5c328f3b5f117ffc693378a2c5b16c4f80f86295,0.322916,unlabeled 0x5c32…6295
+new_accounts,excl_bots,2026-06,1352.71,13727,0x5c328f3b5f117ffc693378a2c5b16c4f80f86295,0.258614,unlabeled 0x5c32…6295
+new_accounts,excl_bots,2026-07,1058.23,17310,0x4e1dcf7ad4e460cfd30791ccc4f9c8a4f820ec67,0.170306,Safe（SafeProxyFactory v1.4.1）
+new_accounts,excl_bots,2026-08,1122.57,15814,0x4e1dcf7ad4e460cfd30791ccc4f9c8a4f820ec67,0.21873,Safe（SafeProxyFactory v1.4.1）
+new_accounts,excl_bots,2026-09,911.15,17502,0x5c328f3b5f117ffc693378a2c5b16c4f80f86295,0.176951,unlabeled 0x5c32…6295
+new_accounts,excl_bots,2026-10,932.26,16224,0x4e1dcf7ad4e460cfd30791ccc4f9c8a4f820ec67,0.17357,Safe（SafeProxyFactory v1.4.1）
+new_accounts,excl_bots,2026-11,1082.98,14180,0x4e1dcf7ad4e460cfd30791ccc4f9c8a4f820ec67,0.228843,Safe（SafeProxyFactory v1.4.1）
+new_accounts,excl_bots,2026-12,1200.63,7100,0x4e1dcf7ad4e460cfd30791ccc4f9c8a4f820ec67,0.223944,Safe（SafeProxyFactory v1.4.1）
+new_accounts,excl_bots,ALL,911.27,101857,0x4e1dcf7ad4e460cfd30791ccc4f9c8a4f820ec67,0.180164,Safe（SafeProxyFactory v1.4.1）

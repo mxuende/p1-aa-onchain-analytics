@@ -1,0 +1,233 @@
+metric,value,unit,source_file,note,source_row,source_col
+bots_smart_new_n,79001,个账户,outputs/tables/q8_bot_summary.csv,窗口内新部署智能账户中的疑似机器人,account_class=smart_new,n_bots
+bots_smart_new_share,0.436812,比例,outputs/tables/q8_bot_summary.csv,窗口内新部署智能账户中疑似机器人的占比,account_class=smart_new,share_bots
+bots_7702_n,11134,个账户,outputs/tables/q8_bot_summary.csv,EOA+7702 账户中的疑似机器人,account_class=eoa_7702,n_bots
+bots_7702_share,0.013474,比例,outputs/tables/q8_bot_summary.csv,EOA+7702 账户中疑似机器人的占比,account_class=eoa_7702,share_bots
+bots_all_n,90189,个账户,outputs/tables/q8_bot_summary.csv,全部 sender 中的疑似机器人（任一规则）,account_class=ALL,n_bots
+bots_rule_burst_n,90079,个账户,outputs/tables/q8_bot_summary.csv,规则 1 突发批量开户簇命中的账户,account_class=ALL,n_burst
+bots_rule_high_freq_n,95,个账户,outputs/tables/q8_bot_summary.csv,规则 2 高频（某天 ≥100 笔）命中的账户,account_class=ALL,n_high_freq
+bots_rule_metronome_n,15,个账户,outputs/tables/q8_bot_summary.csv,规则 3 节拍器（间隔变异系数 <0.1）命中的账户,account_class=ALL,n_metronome
+bots_burst_clusters_n,57,个簇,outputs/tables/q8_threshold_sensitivity.csv,默认阈值下判定的突发批量开户簇数,is_default=True,n_clusters
+validation_known_factory_n,39066,个账户,outputs/tables/q8_detector_validation.csv,已知批量开户 factory 0x5c328f3b… 在 6/3–6/5 部署的账户数,,n_known_factory
+validation_known_factory_flagged_share,1,比例,outputs/tables/q8_detector_validation.csv,其中被通用规则标记为疑似机器人的比例（规则未写死该地址）,,share_known_factory_flagged
+validation_known_factory_share_of_deployments,0.977261,比例,outputs/tables/q8_detector_validation.csv,该 factory 占 6/3–6/5 全部新部署智能账户的比例,,share_of_deployments
+validation_known_factory_share_sponsored,0.0,比例,outputs/tables/q8_detector_validation.csv,该 factory 这几天的账户首笔被 paymaster 代付的比例,,known_factory_share_sponsored
+validation_known_factory_share_active_after_deploy,0.013413,比例,outputs/tables/q8_detector_validation.csv,该 factory 这几天的账户在窗口内有 ≥2 个活跃日（有成功 UserOp 的日子）的比例,,known_factory_share_active_after_deploy_day
+sens7702_n_7702_senders_v08_only,332132,个账户,outputs/tables/q1_7702_rule_sensitivity.csv,7702 规则 v08_only 下的 n_7702_senders（除账户数外剔除疑似机器人）,metric=n_7702_senders,v08_only
+sens7702_n_7702_senders_widened,826318,个账户,outputs/tables/q1_7702_rule_sensitivity.csv,7702 规则 widened 下的 n_7702_senders（除账户数外剔除疑似机器人）,metric=n_7702_senders,widened
+sens7702_n_7702_cohort_excl_bots_v08_only,284102,个账户,outputs/tables/q1_7702_rule_sensitivity.csv,7702 规则 v08_only 下的 n_7702_cohort_excl_bots（除账户数外剔除疑似机器人）,metric=n_7702_cohort_excl_bots,v08_only
+sens7702_n_7702_cohort_excl_bots_widened,738436,个账户,outputs/tables/q1_7702_rule_sensitivity.csv,7702 规则 widened 下的 n_7702_cohort_excl_bots（除账户数外剔除疑似机器人）,metric=n_7702_cohort_excl_bots,widened
+sens7702_ratio_7702_to_smart_new_from_jul_v08_only,3.22367,倍,outputs/tables/q1_7702_rule_sensitivity.csv,7702 规则 v08_only 下的 ratio_7702_to_smart_new_from_jul（除账户数外剔除疑似机器人）,metric=ratio_7702_to_smart_new_from_jul,v08_only
+sens7702_ratio_7702_to_smart_new_from_jul_widened,8.37894,倍,outputs/tables/q1_7702_rule_sensitivity.csv,7702 规则 widened 下的 ratio_7702_to_smart_new_from_jul（除账户数外剔除疑似机器人）,metric=ratio_7702_to_smart_new_from_jul,widened
+sens7702_dau_7702_share_2026_11_v08_only,0.195478,比例,outputs/tables/q1_7702_rule_sensitivity.csv,7702 规则 v08_only 下的 dau_7702_share_2026_11（除账户数外剔除疑似机器人）,metric=dau_7702_share_2026_11,v08_only
+sens7702_dau_7702_share_2026_11_widened,0.787461,比例,outputs/tables/q1_7702_rule_sensitivity.csv,7702 规则 widened 下的 dau_7702_share_2026_11（除账户数外剔除疑似机器人）,metric=dau_7702_share_2026_11,widened
+sens7702_retention_d1_v08_only,0.111162,比例,outputs/tables/q1_7702_rule_sensitivity.csv,7702 规则 v08_only 下的 retention_d1（除账户数外剔除疑似机器人）,metric=retention_d1,v08_only
+sens7702_retention_d1_widened,0.105852,比例,outputs/tables/q1_7702_rule_sensitivity.csv,7702 规则 widened 下的 retention_d1（除账户数外剔除疑似机器人）,metric=retention_d1,widened
+sens7702_retention_d7_v08_only,0.03509,比例,outputs/tables/q1_7702_rule_sensitivity.csv,7702 规则 v08_only 下的 retention_d7（除账户数外剔除疑似机器人）,metric=retention_d7,v08_only
+sens7702_retention_d7_widened,0.038784,比例,outputs/tables/q1_7702_rule_sensitivity.csv,7702 规则 widened 下的 retention_d7（除账户数外剔除疑似机器人）,metric=retention_d7,widened
+sens7702_retention_d30_v08_only,0.013644,比例,outputs/tables/q1_7702_rule_sensitivity.csv,7702 规则 v08_only 下的 retention_d30（除账户数外剔除疑似机器人）,metric=retention_d30,v08_only
+sens7702_retention_d30_widened,0.017355,比例,outputs/tables/q1_7702_rule_sensitivity.csv,7702 规则 widened 下的 retention_d30（除账户数外剔除疑似机器人）,metric=retention_d30,widened
+sens7702_failure_rate_v08_only,0.050364,比例,outputs/tables/q1_7702_rule_sensitivity.csv,7702 规则 v08_only 下的 failure_rate（除账户数外剔除疑似机器人）,metric=failure_rate,v08_only
+sens7702_failure_rate_widened,0.026457,比例,outputs/tables/q1_7702_rule_sensitivity.csv,7702 规则 widened 下的 failure_rate（除账户数外剔除疑似机器人）,metric=failure_rate,widened
+sens7702_n_existing_unverified_v08_only,582175,个账户,outputs/tables/q1_7702_rule_sensitivity.csv,7702 规则 v08_only 下的 n_existing_unverified（除账户数外剔除疑似机器人）,metric=n_existing_unverified,v08_only
+sens7702_n_existing_unverified_widened,87989,个账户,outputs/tables/q1_7702_rule_sensitivity.csv,7702 规则 widened 下的 n_existing_unverified（除账户数外剔除疑似机器人）,metric=n_existing_unverified,widened
+sens7702_bot_share_7702_v08_only,0.02172,比例,outputs/tables/q1_7702_rule_sensitivity.csv,7702 规则 v08_only 下的 bot_share_7702（除账户数外剔除疑似机器人）,metric=bot_share_7702,v08_only
+sens7702_bot_share_7702_widened,0.013474,比例,outputs/tables/q1_7702_rule_sensitivity.csv,7702 规则 widened 下的 bot_share_7702（除账户数外剔除疑似机器人）,metric=bot_share_7702,widened
+ep_v07_userops_from_7702_2026_11,0.772886,比例,outputs/tables/q1_ep_by_class.csv,2026-11：v0.7 × eoa_7702 的 share_of_version（按 UserOp 笔数，含疑似机器人）,month=2026-11;entry_point_version=v0.7;account_class=eoa_7702,share_of_version
+ep_v07_userops_from_smart_new_2026_11,0.095066,比例,outputs/tables/q1_ep_by_class.csv,2026-11：v0.7 × smart_new 的 share_of_version（按 UserOp 笔数，含疑似机器人）,month=2026-11;entry_point_version=v0.7;account_class=smart_new,share_of_version
+ep_7702_userops_on_v07_2026_11,0.763108,比例,outputs/tables/q1_ep_by_class.csv,2026-11：v0.7 × eoa_7702 的 share_of_class（按 UserOp 笔数，含疑似机器人）,month=2026-11;entry_point_version=v0.7;account_class=eoa_7702,share_of_class
+ep_7702_userops_on_v08_2026_11,0.233168,比例,outputs/tables/q1_ep_by_class.csv,2026-11：v0.8 × eoa_7702 的 share_of_class（按 UserOp 笔数，含疑似机器人）,month=2026-11;entry_point_version=v0.8;account_class=eoa_7702,share_of_class
+bots_missed_low_return_eoa_7702_n_clusters,5,个,outputs/tables/q8_missed_low_return_clusters.csv,eoa_7702：规模、低回访、可观察都满足、只因倍数不够没被标记的簇（n_clusters）,segment=eoa_7702,n_clusters
+bots_missed_low_return_eoa_7702_n_accounts,2879,个,outputs/tables/q8_missed_low_return_clusters.csv,eoa_7702：规模、低回访、可观察都满足、只因倍数不够没被标记的簇（n_accounts）,segment=eoa_7702,n_accounts
+bots_missed_low_return_smart_new_n_clusters,0.0,个,outputs/tables/q8_missed_low_return_clusters.csv,smart_new：规模、低回访、可观察都满足、只因倍数不够没被标记的簇（n_clusters）,segment=smart_new,n_clusters
+bots_missed_low_return_smart_new_n_accounts,0.0,个,outputs/tables/q8_missed_low_return_clusters.csv,smart_new：规模、低回访、可观察都满足、只因倍数不够没被标记的簇（n_accounts）,segment=smart_new,n_accounts
+userops_total,5206926,笔,outputs/tables/q1_summary.csv,窗口内白名单 EntryPoint 的 UserOp 总数,metric=userops_total,value
+userop_success_rate,0.977788,比例,outputs/tables/q1_summary.csv,success=true 的比例（按笔）,metric=userop_success_rate,value
+senders_total,1130415,个账户,outputs/tables/q1_summary.csv,窗口内发过 UserOp 的 sender 数,metric=senders_total,value
+dau_mean_raw,14885.21026,个账户/天,outputs/tables/q1_summary.csv,日活（当天有成功 UserOp 的 sender）日均，原始,metric=dau_mean_raw,value
+dau_mean_excl_bots,14333.45641,个账户/天,outputs/tables/q1_summary.csv,日活日均，剔除疑似机器人,metric=dau_mean_excl_bots,value
+dau_bot_share,0.037067,比例,outputs/tables/q1_summary.csv,疑似机器人占日活（按天加总）的比例,metric=dau_bot_share,value
+dau_mean_excl_bots_2026_06,9094.733333,个账户/天,outputs/tables/q1_summary.csv,6 月日活日均（剔除机器人）,metric=dau_mean_excl_bots_2026_06,value
+dau_mean_excl_bots_2026_11,17667.96667,个账户/天,outputs/tables/q1_summary.csv,11 月日活日均（剔除机器人）,metric=dau_mean_excl_bots_2026_11,value
+dau_7702_share_excl_bots_2026_11,0.787461,比例,outputs/tables/q1_summary.csv,11 月日活中 7702 账户的占比（剔除机器人）,metric=dau_7702_share_excl_bots_2026_11,value
+new_smart_raw,180858,个账户,outputs/tables/q1_summary.csv,窗口内新部署的智能账户（原始）,metric=new_smart_raw,value
+new_smart_excl_bots,101857,个账户,outputs/tables/q1_summary.csv,窗口内新部署的智能账户（剔除机器人）,metric=new_smart_excl_bots,value
+new_smart_excl_bots_from_jul,88130,个账户,outputs/tables/q1_summary.csv,7 月起新部署的智能账户（剔除机器人）,metric=new_smart_excl_bots_from_jul,value
+new_7702_excl_bots_from_jul,738436,个账户,outputs/tables/q1_summary.csv,7 月起首次出现的 7702 账户（剔除机器人，即 7702 队列）,metric=new_7702_excl_bots_from_jul,value
+ratio_7702_to_smart_new_from_jul,8.37894,倍,outputs/tables/q1_summary.csv,7 月起 7702 新账户 ÷ 新部署智能账户（都剔除机器人）,metric=ratio_7702_to_smart_new_from_jul,value
+type4_txs_total,4896387,笔,outputs/tables/q1_summary.csv,全网 EIP-7702 type-4 交易总数（窗口内）,metric=type4_txs_total,value
+ratio_type4_to_new_7702,5.925548,倍,outputs/tables/q1_summary.csv,type-4 交易数 ÷ 首次出现的 7702 账户数（原始，含 6 月）,metric=ratio_type4_to_new_7702,value
+eoa_7702_senders,826318,个账户,outputs/tables/q1_summary.csv,按放宽后的规则（v0.8+ 或首笔在 type-4 交易里）识别的 EOA + 7702 sender 数,metric=eoa_7702_senders,value
+eoa_7702_cohort_accounts,749560,个账户,outputs/tables/q1_summary.csv,能进留存队列的 7702 账户（7 月起首次出现）,metric=eoa_7702_cohort_accounts,value
+contract_table_miss_rate,0.011318,比例,outputs/tables/q1_summary.csv,有 AccountDeployed 却不在合约部署表里的比例（合约表漏记率，7702 识别的误差来源之一）,metric=contract_table_miss_rate,value
+ep_share_v08plus_2026_06,0.199855,比例,outputs/tables/q1_entrypoint_monthly_share.csv,2026-06 v0.8+ 的 UserOp 份额,month=2026-06,v08_plus
+ep_share_v08plus_2026_11,0.173585,比例,outputs/tables/q1_entrypoint_monthly_share.csv,2026-11 v0.8+ 的 UserOp 份额,month=2026-11,v08_plus
+ep_share_v07_2026_06,0.625106,比例,outputs/tables/q1_entrypoint_monthly_share.csv,2026-06 v0.7 的 UserOp 份额,month=2026-06,v0.7
+ep_share_v07_2026_11,0.715931,比例,outputs/tables/q1_entrypoint_monthly_share.csv,2026-11 v0.7 的 UserOp 份额,month=2026-11,v0.7
+hhi_new_accounts_raw,1653.92,0–10000,outputs/tables/q2_hhi_summary.csv,账户实现 HHI（new_accounts，raw，全窗口）,scope=new_accounts;version=raw;month=ALL,hhi
+top_factory_share_new_accounts_raw,0.322916,比例,outputs/tables/q2_hhi_summary.csv,第一名账户实现的份额（new_accounts，raw，全窗口）,scope=new_accounts;version=raw;month=ALL,top_share
+hhi_new_accounts_excl_bots,911.27,0–10000,outputs/tables/q2_hhi_summary.csv,账户实现 HHI（new_accounts，excl_bots，全窗口）,scope=new_accounts;version=excl_bots;month=ALL,hhi
+top_factory_share_new_accounts_excl_bots,0.180164,比例,outputs/tables/q2_hhi_summary.csv,第一名账户实现的份额（new_accounts，excl_bots，全窗口）,scope=new_accounts;version=excl_bots;month=ALL,top_share
+hhi_monthly_active_raw,1659.45,0–10000,outputs/tables/q2_hhi_summary.csv,账户实现 HHI（monthly_active，raw，全窗口）,scope=monthly_active;version=raw;month=ALL,hhi
+top_factory_share_monthly_active_raw,0.323517,比例,outputs/tables/q2_hhi_summary.csv,第一名账户实现的份额（monthly_active，raw，全窗口）,scope=monthly_active;version=raw;month=ALL,top_share
+hhi_monthly_active_excl_bots,915.23,0–10000,outputs/tables/q2_hhi_summary.csv,账户实现 HHI（monthly_active，excl_bots，全窗口）,scope=monthly_active;version=excl_bots;month=ALL,hhi
+top_factory_share_monthly_active_excl_bots,0.180762,比例,outputs/tables/q2_hhi_summary.csv,第一名账户实现的份额（monthly_active，excl_bots，全窗口）,scope=monthly_active;version=excl_bots;month=ALL,top_share
+retention_d1_smart_new_raw,0.044011,比例,outputs/tables/sql_08_cohort_retention.csv,D1 点留存，新部署的智能账户，raw，全部队列,segment=smart_new;version=raw;cohort_week=ALL;day_n=1,retention
+retention_d7_smart_new_raw,0.017906,比例,outputs/tables/sql_08_cohort_retention.csv,D7 点留存，新部署的智能账户，raw，全部队列,segment=smart_new;version=raw;cohort_week=ALL;day_n=7,retention
+retention_d30_smart_new_raw,0.008695,比例,outputs/tables/sql_08_cohort_retention.csv,D30 点留存，新部署的智能账户，raw，全部队列,segment=smart_new;version=raw;cohort_week=ALL;day_n=30,retention
+cohort_size_smart_new_raw,180858,个账户,outputs/tables/sql_08_cohort_retention.csv,留存队列账户数，新部署的智能账户，raw,segment=smart_new;version=raw;cohort_week=ALL;day_n=1,cohort_size
+r30_smart_new_raw,0.152962,比例,outputs/tables/sql_09_retention_by_segment.csv,30 天内回访率（第 1–30 天任意一天活跃），新部署的智能账户，raw,dimension=all;segment=smart_new;version=raw;key=ALL,r30
+retention_d1_smart_new_excl_bots,0.073787,比例,outputs/tables/sql_08_cohort_retention.csv,D1 点留存，新部署的智能账户，excl_bots，全部队列,segment=smart_new;version=excl_bots;cohort_week=ALL;day_n=1,retention
+retention_d7_smart_new_excl_bots,0.031146,比例,outputs/tables/sql_08_cohort_retention.csv,D7 点留存，新部署的智能账户，excl_bots，全部队列,segment=smart_new;version=excl_bots;cohort_week=ALL;day_n=7,retention
+retention_d30_smart_new_excl_bots,0.015714,比例,outputs/tables/sql_08_cohort_retention.csv,D30 点留存，新部署的智能账户，excl_bots，全部队列,segment=smart_new;version=excl_bots;cohort_week=ALL;day_n=30,retention
+cohort_size_smart_new_excl_bots,101857,个账户,outputs/tables/sql_08_cohort_retention.csv,留存队列账户数，新部署的智能账户，excl_bots,segment=smart_new;version=excl_bots;cohort_week=ALL;day_n=1,cohort_size
+r30_smart_new_excl_bots,0.246978,比例,outputs/tables/sql_09_retention_by_segment.csv,30 天内回访率（第 1–30 天任意一天活跃），新部署的智能账户，excl_bots,dimension=all;segment=smart_new;version=excl_bots;key=ALL,r30
+retention_d1_eoa_7702_raw,0.104344,比例,outputs/tables/sql_08_cohort_retention.csv,D1 点留存，EOA + 7702 账户，raw，全部队列,segment=eoa_7702;version=raw;cohort_week=ALL;day_n=1,retention
+retention_d7_eoa_7702_raw,0.038219,比例,outputs/tables/sql_08_cohort_retention.csv,D7 点留存，EOA + 7702 账户，raw，全部队列,segment=eoa_7702;version=raw;cohort_week=ALL;day_n=7,retention
+retention_d30_eoa_7702_raw,0.017077,比例,outputs/tables/sql_08_cohort_retention.csv,D30 点留存，EOA + 7702 账户，raw，全部队列,segment=eoa_7702;version=raw;cohort_week=ALL;day_n=30,retention
+cohort_size_eoa_7702_raw,749560,个账户,outputs/tables/sql_08_cohort_retention.csv,留存队列账户数，EOA + 7702 账户，raw,segment=eoa_7702;version=raw;cohort_week=ALL;day_n=1,cohort_size
+r30_eoa_7702_raw,0.337306,比例,outputs/tables/sql_09_retention_by_segment.csv,30 天内回访率（第 1–30 天任意一天活跃），EOA + 7702 账户，raw,dimension=all;segment=eoa_7702;version=raw;key=ALL,r30
+retention_d1_eoa_7702_excl_bots,0.105852,比例,outputs/tables/sql_08_cohort_retention.csv,D1 点留存，EOA + 7702 账户，excl_bots，全部队列,segment=eoa_7702;version=excl_bots;cohort_week=ALL;day_n=1,retention
+retention_d7_eoa_7702_excl_bots,0.038784,比例,outputs/tables/sql_08_cohort_retention.csv,D7 点留存，EOA + 7702 账户，excl_bots，全部队列,segment=eoa_7702;version=excl_bots;cohort_week=ALL;day_n=7,retention
+retention_d30_eoa_7702_excl_bots,0.017355,比例,outputs/tables/sql_08_cohort_retention.csv,D30 点留存，EOA + 7702 账户，excl_bots，全部队列,segment=eoa_7702;version=excl_bots;cohort_week=ALL;day_n=30,retention
+cohort_size_eoa_7702_excl_bots,738436,个账户,outputs/tables/sql_08_cohort_retention.csv,留存队列账户数，EOA + 7702 账户，excl_bots,segment=eoa_7702;version=excl_bots;cohort_week=ALL;day_n=1,cohort_size
+r30_eoa_7702_excl_bots,0.342902,比例,outputs/tables/sql_09_retention_by_segment.csv,30 天内回访率（第 1–30 天任意一天活跃），EOA + 7702 账户，excl_bots,dimension=all;segment=eoa_7702;version=excl_bots;key=ALL,r30
+retention_d1_smart_new_v06_excl_bots,0.09527,比例,outputs/tables/sql_09_retention_by_segment.csv,D1，新部署的智能账户，首笔在 v0.6 上，剔除机器人,dimension=first_op_entry_point;segment=smart_new;version=excl_bots;key=v0.6,d1
+retention_d7_smart_new_v06_excl_bots,0.041233,比例,outputs/tables/sql_09_retention_by_segment.csv,D7，新部署的智能账户，首笔在 v0.6 上，剔除机器人,dimension=first_op_entry_point;segment=smart_new;version=excl_bots;key=v0.6,d7
+retention_d30_smart_new_v06_excl_bots,0.019458,比例,outputs/tables/sql_09_retention_by_segment.csv,D30，新部署的智能账户，首笔在 v0.6 上，剔除机器人,dimension=first_op_entry_point;segment=smart_new;version=excl_bots;key=v0.6,d30
+retention_r30_smart_new_v06_excl_bots,0.320109,比例,outputs/tables/sql_09_retention_by_segment.csv,R30，新部署的智能账户，首笔在 v0.6 上，剔除机器人,dimension=first_op_entry_point;segment=smart_new;version=excl_bots;key=v0.6,r30
+cohort_size_smart_new_v06_excl_bots,29997,个账户,outputs/tables/sql_09_retention_by_segment.csv,留存队列账户数，新部署的智能账户，首笔在 v0.6 上，剔除机器人,dimension=first_op_entry_point;segment=smart_new;version=excl_bots;key=v0.6,n_accounts
+retention_d1_eoa_7702_v07_excl_bots,0.102445,比例,outputs/tables/sql_09_retention_by_segment.csv,D1，EOA + 7702 账户，首笔在 v0.7 上，剔除机器人,dimension=first_op_entry_point;segment=eoa_7702;version=excl_bots;key=v0.7,d1
+retention_d7_eoa_7702_v07_excl_bots,0.041109,比例,outputs/tables/sql_09_retention_by_segment.csv,D7，EOA + 7702 账户，首笔在 v0.7 上，剔除机器人,dimension=first_op_entry_point;segment=eoa_7702;version=excl_bots;key=v0.7,d7
+retention_d30_eoa_7702_v07_excl_bots,0.019983,比例,outputs/tables/sql_09_retention_by_segment.csv,D30，EOA + 7702 账户，首笔在 v0.7 上，剔除机器人,dimension=first_op_entry_point;segment=eoa_7702;version=excl_bots;key=v0.7,d30
+retention_r30_eoa_7702_v07_excl_bots,0.346031,比例,outputs/tables/sql_09_retention_by_segment.csv,R30，EOA + 7702 账户，首笔在 v0.7 上，剔除机器人,dimension=first_op_entry_point;segment=eoa_7702;version=excl_bots;key=v0.7,r30
+cohort_size_eoa_7702_v07_excl_bots,454068,个账户,outputs/tables/sql_09_retention_by_segment.csv,留存队列账户数，EOA + 7702 账户，首笔在 v0.7 上，剔除机器人,dimension=first_op_entry_point;segment=eoa_7702;version=excl_bots;key=v0.7,n_accounts
+retention_d1_smart_new_v07_excl_bots,0.064666,比例,outputs/tables/sql_09_retention_by_segment.csv,D1，新部署的智能账户，首笔在 v0.7 上，剔除机器人,dimension=first_op_entry_point;segment=smart_new;version=excl_bots;key=v0.7,d1
+retention_d7_smart_new_v07_excl_bots,0.026804,比例,outputs/tables/sql_09_retention_by_segment.csv,D7，新部署的智能账户，首笔在 v0.7 上，剔除机器人,dimension=first_op_entry_point;segment=smart_new;version=excl_bots;key=v0.7,d7
+retention_d30_smart_new_v07_excl_bots,0.014043,比例,outputs/tables/sql_09_retention_by_segment.csv,D30，新部署的智能账户，首笔在 v0.7 上，剔除机器人,dimension=first_op_entry_point;segment=smart_new;version=excl_bots;key=v0.7,d30
+retention_r30_smart_new_v07_excl_bots,0.213999,比例,outputs/tables/sql_09_retention_by_segment.csv,R30，新部署的智能账户，首笔在 v0.7 上，剔除机器人,dimension=first_op_entry_point;segment=smart_new;version=excl_bots;key=v0.7,r30
+cohort_size_smart_new_v07_excl_bots,71404,个账户,outputs/tables/sql_09_retention_by_segment.csv,留存队列账户数，新部署的智能账户，首笔在 v0.7 上，剔除机器人,dimension=first_op_entry_point;segment=smart_new;version=excl_bots;key=v0.7,n_accounts
+retention_d1_eoa_7702_v08_excl_bots,0.1111,比例,outputs/tables/sql_09_retention_by_segment.csv,D1，EOA + 7702 账户，首笔在 v0.8 上，剔除机器人,dimension=first_op_entry_point;segment=eoa_7702;version=excl_bots;key=v0.8,d1
+retention_d7_eoa_7702_v08_excl_bots,0.034998,比例,outputs/tables/sql_09_retention_by_segment.csv,D7，EOA + 7702 账户，首笔在 v0.8 上，剔除机器人,dimension=first_op_entry_point;segment=eoa_7702;version=excl_bots;key=v0.8,d7
+retention_d30_eoa_7702_v08_excl_bots,0.013559,比例,outputs/tables/sql_09_retention_by_segment.csv,D30，EOA + 7702 账户，首笔在 v0.8 上，剔除机器人,dimension=first_op_entry_point;segment=eoa_7702;version=excl_bots;key=v0.8,d30
+retention_r30_eoa_7702_v08_excl_bots,0.337777,比例,outputs/tables/sql_09_retention_by_segment.csv,R30，EOA + 7702 账户，首笔在 v0.8 上，剔除机器人,dimension=first_op_entry_point;segment=eoa_7702;version=excl_bots;key=v0.8,r30
+cohort_size_eoa_7702_v08_excl_bots,283175,个账户,outputs/tables/sql_09_retention_by_segment.csv,留存队列账户数，EOA + 7702 账户，首笔在 v0.8 上，剔除机器人,dimension=first_op_entry_point;segment=eoa_7702;version=excl_bots;key=v0.8,n_accounts
+payment_share_sponsored,0.242918,比例,outputs/tables/sql_04_payment_mode_mix.csv,全窗口 paymaster 代付 的 UserOp 占比（按笔）,month=ALL;payment_mode=sponsored,share_of_ops
+payment_share_token_paid,0.392319,比例,outputs/tables/sql_04_payment_mode_mix.csv,全窗口 用户用代币付 的 UserOp 占比（按笔）,month=ALL;payment_mode=token_paid,share_of_ops
+payment_share_self_paid,0.083333,比例,outputs/tables/sql_04_payment_mode_mix.csv,全窗口 账户自付（ETH） 的 UserOp 占比（按笔）,month=ALL;payment_mode=self_paid,share_of_ops
+payment_share_bundler_sponsored,0.28143,比例,outputs/tables/sql_04_payment_mode_mix.csv,全窗口 bundler 垫付（actualGasCost=0） 的 UserOp 占比（按笔）,month=ALL;payment_mode=bundler_sponsored,share_of_ops
+avg_cost_usd_per_op_sponsored,0.32944,美元/笔,outputs/tables/sql_04_payment_mode_mix.csv,全窗口 paymaster 代付 每笔平均 gas 成本,month=ALL;payment_mode=sponsored,avg_cost_usd
+avg_cost_usd_per_op_token_paid,0.377962,美元/笔,outputs/tables/sql_04_payment_mode_mix.csv,全窗口 用户用代币付 每笔平均 gas 成本,month=ALL;payment_mode=token_paid,avg_cost_usd
+avg_cost_usd_per_op_self_paid,0.294721,美元/笔,outputs/tables/sql_04_payment_mode_mix.csv,全窗口 账户自付（ETH） 每笔平均 gas 成本,month=ALL;payment_mode=self_paid,avg_cost_usd
+token_paid_top2_receivers_share_of_all_ops,0.327452,比例,outputs/tables/q4_receiver_dependency.csv,token_paid 判定依赖的前 2 个 paymaster 指定收款地址（均为 Pimlico singleton paymaster v0.7）撑起的 UserOp 占全部的比例,rank=2,cum_share
+gas_usd_per_active_mean_2026_11_excl_bots,0.555082,美元,outputs/tables/sql_05_gas_cost_per_active_account.csv,2026-11，剔除疑似机器人：每个活跃账户当月 gas 成本均值,month=2026-11;version=excl_bots,gas_usd_per_active_mean
+gas_usd_per_active_median_2026_11_excl_bots,0.116625,美元,outputs/tables/sql_05_gas_cost_per_active_account.csv,2026-11，剔除疑似机器人：每个活跃账户当月 gas 成本中位数,month=2026-11;version=excl_bots,gas_usd_per_active_median
+share_sponsored_2026_11_excl_bots,0.169869,比例,outputs/tables/sql_05_gas_cost_per_active_account.csv,2026-11，剔除疑似机器人：当月活跃账户的 UserOp 中 paymaster 代付的占比,month=2026-11;version=excl_bots,share_sponsored
+first_op_cost_usd_mean_smart_new,0.606338,美元,outputs/tables/sql_06_first_n_ops_cost.csv,新账户第 1 笔 UserOp 的平均 gas 成本（smart_new，剔除机器人；智能账户含部署）,account_class=smart_new;version=excl_bots;population=all;first_op_ep=ALL;n=1,cost_usd_mean
+first_op_cost_usd_median_smart_new,0.127248,美元,outputs/tables/sql_06_first_n_ops_cost.csv,新账户第 1 笔 UserOp 的 gas 成本中位数（smart_new，剔除机器人）,account_class=smart_new;version=excl_bots;population=all;first_op_ep=ALL;n=1,cost_usd_median
+cost_per_retained_d30_n1_smart_new,14.407939,美元/留存用户,outputs/tables/q4_unit_economics.csv,代付前 1 笔、中位数 gas 价格情景下每个留存用户（d30）的成本（smart_new）,segment=smart_new;first_op_ep=ALL;n=1;regime=median_gas_p50;retention_def=d30,cost_per_retained_usd
+cost_per_retained_r30_n1_smart_new,0.916707,美元/留存用户,outputs/tables/q4_unit_economics.csv,代付前 1 笔、中位数 gas 价格情景下每个留存用户（r30）的成本（smart_new）,segment=smart_new;first_op_ep=ALL;n=1;regime=median_gas_p50;retention_def=r30,cost_per_retained_usd
+cost_per_new_user_n1_smart_new,0.226406,美元/新用户,outputs/tables/q4_unit_economics.csv,代付前 1 笔、中位数 gas 价格情景下每个新用户的成本（smart_new）,segment=smart_new;first_op_ep=ALL;n=1;regime=median_gas_p50;retention_def=d30,cost_per_new_user_usd
+cost_per_retained_d30_n5_smart_new,23.599147,美元/留存用户,outputs/tables/q4_unit_economics.csv,代付前 5 笔、中位数 gas 价格情景下每个留存用户（d30）的成本（smart_new）,segment=smart_new;first_op_ep=ALL;n=5;regime=median_gas_p50;retention_def=d30,cost_per_retained_usd
+cost_per_retained_r30_n5_smart_new,1.501498,美元/留存用户,outputs/tables/q4_unit_economics.csv,代付前 5 笔、中位数 gas 价格情景下每个留存用户（r30）的成本（smart_new）,segment=smart_new;first_op_ep=ALL;n=5;regime=median_gas_p50;retention_def=r30,cost_per_retained_usd
+cost_per_new_user_n5_smart_new,0.370837,美元/新用户,outputs/tables/q4_unit_economics.csv,代付前 5 笔、中位数 gas 价格情景下每个新用户的成本（smart_new）,segment=smart_new;first_op_ep=ALL;n=5;regime=median_gas_p50;retention_def=d30,cost_per_new_user_usd
+cost_per_retained_d30_n20_smart_new,30.603898,美元/留存用户,outputs/tables/q4_unit_economics.csv,代付前 20 笔、中位数 gas 价格情景下每个留存用户（d30）的成本（smart_new）,segment=smart_new;first_op_ep=ALL;n=20;regime=median_gas_p50;retention_def=d30,cost_per_retained_usd
+cost_per_retained_r30_n20_smart_new,1.947176,美元/留存用户,outputs/tables/q4_unit_economics.csv,代付前 20 笔、中位数 gas 价格情景下每个留存用户（r30）的成本（smart_new）,segment=smart_new;first_op_ep=ALL;n=20;regime=median_gas_p50;retention_def=r30,cost_per_retained_usd
+cost_per_new_user_n20_smart_new,0.48091,美元/新用户,outputs/tables/q4_unit_economics.csv,代付前 20 笔、中位数 gas 价格情景下每个新用户的成本（smart_new）,segment=smart_new;first_op_ep=ALL;n=20;regime=median_gas_p50;retention_def=d30,cost_per_new_user_usd
+cost_per_retained_d30_n5_smart_new_observed,63.843834,美元/留存用户,outputs/tables/q4_unit_economics.csv,代付前 5 笔、按链上记录的实际成本（bundler 垫付记为 0，会低估）每个 D30 留存用户的成本（smart_new）,segment=smart_new;first_op_ep=ALL;n=5;regime=observed;retention_def=d30,cost_per_retained_usd
+q4_usd_per_gigagas_aggregate_smart_new,1065.071443,美元/10亿gas,outputs/tables/q4_observed_vs_scenario.csv,前 5 笔实付 gas 单价（总成本 ÷ 总 gas）（smart_new，剔除机器人）,segment=smart_new,usd_per_gigagas_aggregate
+q4_usd_per_gigagas_median_account_smart_new,314.959001,美元/10亿gas,outputs/tables/q4_observed_vs_scenario.csv,前 5 笔实付 gas 单价的账户中位数（smart_new，剔除机器人）,segment=smart_new,usd_per_gigagas_median_account
+q4_usd_per_gigagas_scenario_median_smart_new,393.586241,美元/10亿gas,outputs/tables/q4_observed_vs_scenario.csv,主口径情景单价（中位数 gwei × ETH 中位价）（smart_new，剔除机器人）,segment=smart_new,usd_per_gigagas_scenario_median
+q4_share_accounts_zero_cost_smart_new,0.191327,比例,outputs/tables/q4_observed_vs_scenario.csv,前 5 笔链上记录成本为 0 的账户比例（bundler 垫付）（smart_new，剔除机器人）,segment=smart_new,share_accounts_zero_cost
+q4_top1pct_accounts_cost_share_smart_new,0.324681,比例,outputs/tables/q4_observed_vs_scenario.csv,成本最高的 1% 账户占前 5 笔总成本的比例（smart_new，剔除机器人）,segment=smart_new,top1pct_accounts_cost_share
+cost_per_retained_d30_n5_smart_new_v06,19.810718,美元/留存用户,outputs/tables/q4_unit_economics.csv,代付前 5 笔、中位数 gas 价格、首笔在 v0.6 上的 smart_new 每个 D30 留存用户的成本,segment=smart_new;first_op_ep=v0.6;n=5;regime=median_gas_p50;retention_def=d30,cost_per_retained_usd
+cost_per_retained_d30_n5_smart_new_v07,25.877369,美元/留存用户,outputs/tables/q4_unit_economics.csv,代付前 5 笔、中位数 gas 价格、首笔在 v0.7 上的 smart_new 每个 D30 留存用户的成本,segment=smart_new;first_op_ep=v0.7;n=5;regime=median_gas_p50;retention_def=d30,cost_per_retained_usd
+cost_per_retained_d30_n5_smart_new_low_gas_p10,12.99027,美元/留存用户,outputs/tables/q4_unit_economics.csv,代付前 5 笔、gas 价格情景 low_gas_p10 下每个 D30 留存用户的成本（smart_new）,segment=smart_new;first_op_ep=ALL;n=5;regime=low_gas_p10;retention_def=d30,cost_per_retained_usd
+cost_per_retained_d30_n5_smart_new_high_gas_p90,51.141694,美元/留存用户,outputs/tables/q4_unit_economics.csv,代付前 5 笔、gas 价格情景 high_gas_p90 下每个 D30 留存用户的成本（smart_new）,segment=smart_new;first_op_ep=ALL;n=5;regime=high_gas_p90;retention_def=d30,cost_per_retained_usd
+first_op_cost_usd_mean_eoa_7702,0.30808,美元,outputs/tables/sql_06_first_n_ops_cost.csv,新账户第 1 笔 UserOp 的平均 gas 成本（eoa_7702，剔除机器人；智能账户含部署）,account_class=eoa_7702;version=excl_bots;population=all;first_op_ep=ALL;n=1,cost_usd_mean
+first_op_cost_usd_median_eoa_7702,0.057568,美元,outputs/tables/sql_06_first_n_ops_cost.csv,新账户第 1 笔 UserOp 的 gas 成本中位数（eoa_7702，剔除机器人）,account_class=eoa_7702;version=excl_bots;population=all;first_op_ep=ALL;n=1,cost_usd_median
+cost_per_retained_d30_n1_eoa_7702,8.07583,美元/留存用户,outputs/tables/q4_unit_economics.csv,代付前 1 笔、中位数 gas 价格情景下每个留存用户（d30）的成本（eoa_7702）,segment=eoa_7702;first_op_ep=ALL;n=1;regime=median_gas_p50;retention_def=d30,cost_per_retained_usd
+cost_per_retained_r30_n1_eoa_7702,0.408735,美元/留存用户,outputs/tables/q4_unit_economics.csv,代付前 1 笔、中位数 gas 价格情景下每个留存用户（r30）的成本（eoa_7702）,segment=eoa_7702;first_op_ep=ALL;n=1;regime=median_gas_p50;retention_def=r30,cost_per_retained_usd
+cost_per_new_user_n1_eoa_7702,0.140156,美元/新用户,outputs/tables/q4_unit_economics.csv,代付前 1 笔、中位数 gas 价格情景下每个新用户的成本（eoa_7702）,segment=eoa_7702;first_op_ep=ALL;n=1;regime=median_gas_p50;retention_def=d30,cost_per_new_user_usd
+cost_per_retained_d30_n5_eoa_7702,17.191495,美元/留存用户,outputs/tables/q4_unit_economics.csv,代付前 5 笔、中位数 gas 价格情景下每个留存用户（d30）的成本（eoa_7702）,segment=eoa_7702;first_op_ep=ALL;n=5;regime=median_gas_p50;retention_def=d30,cost_per_retained_usd
+cost_per_retained_r30_n5_eoa_7702,0.870098,美元/留存用户,outputs/tables/q4_unit_economics.csv,代付前 5 笔、中位数 gas 价格情景下每个留存用户（r30）的成本（eoa_7702）,segment=eoa_7702;first_op_ep=ALL;n=5;regime=median_gas_p50;retention_def=r30,cost_per_retained_usd
+cost_per_new_user_n5_eoa_7702,0.298358,美元/新用户,outputs/tables/q4_unit_economics.csv,代付前 5 笔、中位数 gas 价格情景下每个新用户的成本（eoa_7702）,segment=eoa_7702;first_op_ep=ALL;n=5;regime=median_gas_p50;retention_def=d30,cost_per_new_user_usd
+cost_per_retained_d30_n20_eoa_7702,24.67602,美元/留存用户,outputs/tables/q4_unit_economics.csv,代付前 20 笔、中位数 gas 价格情景下每个留存用户（d30）的成本（eoa_7702）,segment=eoa_7702;first_op_ep=ALL;n=20;regime=median_gas_p50;retention_def=d30,cost_per_retained_usd
+cost_per_retained_r30_n20_eoa_7702,1.248906,美元/留存用户,outputs/tables/q4_unit_economics.csv,代付前 20 笔、中位数 gas 价格情景下每个留存用户（r30）的成本（eoa_7702）,segment=eoa_7702;first_op_ep=ALL;n=20;regime=median_gas_p50;retention_def=r30,cost_per_retained_usd
+cost_per_new_user_n20_eoa_7702,0.428252,美元/新用户,outputs/tables/q4_unit_economics.csv,代付前 20 笔、中位数 gas 价格情景下每个新用户的成本（eoa_7702）,segment=eoa_7702;first_op_ep=ALL;n=20;regime=median_gas_p50;retention_def=d30,cost_per_new_user_usd
+cost_per_retained_d30_n5_eoa_7702_observed,31.608009,美元/留存用户,outputs/tables/q4_unit_economics.csv,代付前 5 笔、按链上记录的实际成本（bundler 垫付记为 0，会低估）每个 D30 留存用户的成本（eoa_7702）,segment=eoa_7702;first_op_ep=ALL;n=5;regime=observed;retention_def=d30,cost_per_retained_usd
+q4_usd_per_gigagas_aggregate_eoa_7702,723.641781,美元/10亿gas,outputs/tables/q4_observed_vs_scenario.csv,前 5 笔实付 gas 单价（总成本 ÷ 总 gas）（eoa_7702，剔除机器人）,segment=eoa_7702,usd_per_gigagas_aggregate
+q4_usd_per_gigagas_median_account_eoa_7702,221.938531,美元/10亿gas,outputs/tables/q4_observed_vs_scenario.csv,前 5 笔实付 gas 单价的账户中位数（eoa_7702，剔除机器人）,segment=eoa_7702,usd_per_gigagas_median_account
+q4_usd_per_gigagas_scenario_median_eoa_7702,393.586241,美元/10亿gas,outputs/tables/q4_observed_vs_scenario.csv,主口径情景单价（中位数 gwei × ETH 中位价）（eoa_7702，剔除机器人）,segment=eoa_7702,usd_per_gigagas_scenario_median
+q4_share_accounts_zero_cost_eoa_7702,0.354083,比例,outputs/tables/q4_observed_vs_scenario.csv,前 5 笔链上记录成本为 0 的账户比例（bundler 垫付）（eoa_7702，剔除机器人）,segment=eoa_7702,share_accounts_zero_cost
+q4_top1pct_accounts_cost_share_eoa_7702,0.362674,比例,outputs/tables/q4_observed_vs_scenario.csv,成本最高的 1% 账户占前 5 笔总成本的比例（eoa_7702，剔除机器人）,segment=eoa_7702,top1pct_accounts_cost_share
+cost_per_retained_d30_n5_eoa_7702_v07,13.083407,美元/留存用户,outputs/tables/q4_unit_economics.csv,代付前 5 笔、中位数 gas 价格、首笔在 v0.7 上的 eoa_7702 每个 D30 留存用户的成本,segment=eoa_7702;first_op_ep=v0.7;n=5;regime=median_gas_p50;retention_def=d30,cost_per_retained_usd
+cost_per_retained_d30_n5_eoa_7702_v08,25.785101,美元/留存用户,outputs/tables/q4_unit_economics.csv,代付前 5 笔、中位数 gas 价格、首笔在 v0.8 上的 eoa_7702 每个 D30 留存用户的成本,segment=eoa_7702;first_op_ep=v0.8;n=5;regime=median_gas_p50;retention_def=d30,cost_per_retained_usd
+cost_per_retained_d30_n5_eoa_7702_low_gas_p10,9.463146,美元/留存用户,outputs/tables/q4_unit_economics.csv,代付前 5 笔、gas 价格情景 low_gas_p10 下每个 D30 留存用户的成本（eoa_7702）,segment=eoa_7702;first_op_ep=ALL;n=5;regime=low_gas_p10;retention_def=d30,cost_per_retained_usd
+cost_per_retained_d30_n5_eoa_7702_high_gas_p90,37.255677,美元/留存用户,outputs/tables/q4_unit_economics.csv,代付前 5 笔、gas 价格情景 high_gas_p90 下每个 D30 留存用户的成本（eoa_7702）,segment=eoa_7702;first_op_ep=ALL;n=5;regime=high_gas_p90;retention_def=d30,cost_per_retained_usd
+q5_naive_all_estimate,0.068999,比例差,outputs/tables/q5_sponsorship_effect.csv,首笔代付 vs 用户自付的 r30 差（naive，all_factories）,method=naive;sample=all_factories;outcome=r30,estimate
+q5_naive_all_ci_low,0.062438,比例差,outputs/tables/q5_sponsorship_effect.csv,首笔代付 vs 用户自付的 r30 差（naive，all_factories）,method=naive;sample=all_factories;outcome=r30,ci_low
+q5_naive_all_ci_high,0.07556,比例差,outputs/tables/q5_sponsorship_effect.csv,首笔代付 vs 用户自付的 r30 差（naive，all_factories）,method=naive;sample=all_factories;outcome=r30,ci_high
+q5_naive_mixed_estimate,0.104081,比例差,outputs/tables/q5_sponsorship_effect.csv,首笔代付 vs 用户自付的 r30 差（naive，mixed_factories）,method=naive;sample=mixed_factories;outcome=r30,estimate
+q5_naive_mixed_ci_low,0.094027,比例差,outputs/tables/q5_sponsorship_effect.csv,首笔代付 vs 用户自付的 r30 差（naive，mixed_factories）,method=naive;sample=mixed_factories;outcome=r30,ci_low
+q5_naive_mixed_ci_high,0.114136,比例差,outputs/tables/q5_sponsorship_effect.csv,首笔代付 vs 用户自付的 r30 差（naive，mixed_factories）,method=naive;sample=mixed_factories;outcome=r30,ci_high
+q5_stratified_estimate,0.034845,比例差,outputs/tables/q5_sponsorship_effect.csv,首笔代付 vs 用户自付的 r30 差（stratified_factory，mixed_factories）,method=stratified_factory;sample=mixed_factories;outcome=r30,estimate
+q5_stratified_ci_low,0.020194,比例差,outputs/tables/q5_sponsorship_effect.csv,首笔代付 vs 用户自付的 r30 差（stratified_factory，mixed_factories）,method=stratified_factory;sample=mixed_factories;outcome=r30,ci_low
+q5_stratified_ci_high,0.050312,比例差,outputs/tables/q5_sponsorship_effect.csv,首笔代付 vs 用户自付的 r30 差（stratified_factory，mixed_factories）,method=stratified_factory;sample=mixed_factories;outcome=r30,ci_high
+q5_matched_estimate,-0.005379,比例差,outputs/tables/q5_sponsorship_effect.csv,首笔代付 vs 用户自付的 r30 差（matched_factory_week_d0，mixed_factories）,method=matched_factory_week_d0;sample=mixed_factories;outcome=r30,estimate
+q5_matched_ci_low,-0.023785,比例差,outputs/tables/q5_sponsorship_effect.csv,首笔代付 vs 用户自付的 r30 差（matched_factory_week_d0，mixed_factories）,method=matched_factory_week_d0;sample=mixed_factories;outcome=r30,ci_low
+q5_matched_ci_high,0.010728,比例差,outputs/tables/q5_sponsorship_effect.csv,首笔代付 vs 用户自付的 r30 差（matched_factory_week_d0，mixed_factories）,method=matched_factory_week_d0;sample=mixed_factories;outcome=r30,ci_high
+q5_regression_estimate,0.083388,比例差,outputs/tables/q5_sponsorship_effect.csv,首笔代付 vs 用户自付的 r30 差（regression_fe，mixed_factories）,method=regression_fe;sample=mixed_factories;outcome=r30,estimate
+q5_regression_ci_low,0.069969,比例差,outputs/tables/q5_sponsorship_effect.csv,首笔代付 vs 用户自付的 r30 差（regression_fe，mixed_factories）,method=regression_fe;sample=mixed_factories;outcome=r30,ci_low
+q5_regression_ci_high,0.096807,比例差,outputs/tables/q5_sponsorship_effect.csv,首笔代付 vs 用户自付的 r30 差（regression_fe，mixed_factories）,method=regression_fe;sample=mixed_factories;outcome=r30,ci_high
+q5_matched_no_d0_estimate,0.013401,比例差,outputs/tables/q5_sponsorship_effect.csv,首笔代付 vs 用户自付的 r30 差（matched_factory_week，mixed_factories）,method=matched_factory_week;sample=mixed_factories;outcome=r30,estimate
+q5_matched_no_d0_ci_low,-0.0022,比例差,outputs/tables/q5_sponsorship_effect.csv,首笔代付 vs 用户自付的 r30 差（matched_factory_week，mixed_factories）,method=matched_factory_week;sample=mixed_factories;outcome=r30,ci_low
+q5_matched_no_d0_ci_high,0.033331,比例差,outputs/tables/q5_sponsorship_effect.csv,首笔代付 vs 用户自付的 r30 差（matched_factory_week，mixed_factories）,method=matched_factory_week;sample=mixed_factories;outcome=r30,ci_high
+q5_regression_no_d0_estimate,0.097755,比例差,outputs/tables/q5_sponsorship_effect.csv,首笔代付 vs 用户自付的 r30 差（regression_fe_no_d0，mixed_factories）,method=regression_fe_no_d0;sample=mixed_factories;outcome=r30,estimate
+q5_regression_no_d0_ci_low,0.084276,比例差,outputs/tables/q5_sponsorship_effect.csv,首笔代付 vs 用户自付的 r30 差（regression_fe_no_d0，mixed_factories）,method=regression_fe_no_d0;sample=mixed_factories;outcome=r30,ci_low
+q5_regression_no_d0_ci_high,0.111233,比例差,outputs/tables/q5_sponsorship_effect.csv,首笔代付 vs 用户自付的 r30 差（regression_fe_no_d0，mixed_factories）,method=regression_fe_no_d0;sample=mixed_factories;outcome=r30,ci_high
+q5_regression_fxw_estimate,0.081322,比例差,outputs/tables/q5_sponsorship_effect.csv,首笔代付 vs 用户自付的 r30 差（regression_fe_factory_x_week，mixed_factories）,method=regression_fe_factory_x_week;sample=mixed_factories;outcome=r30,estimate
+q5_regression_fxw_ci_low,0.067621,比例差,outputs/tables/q5_sponsorship_effect.csv,首笔代付 vs 用户自付的 r30 差（regression_fe_factory_x_week，mixed_factories）,method=regression_fe_factory_x_week;sample=mixed_factories;outcome=r30,ci_low
+q5_regression_fxw_ci_high,0.095023,比例差,outputs/tables/q5_sponsorship_effect.csv,首笔代付 vs 用户自付的 r30 差（regression_fe_factory_x_week，mixed_factories）,method=regression_fe_factory_x_week;sample=mixed_factories;outcome=r30,ci_high
+q5_matched_d7_estimate,-0.001623,比例差,outputs/tables/q5_sponsorship_effect.csv,首笔代付 vs 用户自付的 d7 差（matched_factory_week_d0，mixed_factories）,method=matched_factory_week_d0;sample=mixed_factories;outcome=d7,estimate
+q5_matched_d7_ci_low,-0.010686,比例差,outputs/tables/q5_sponsorship_effect.csv,首笔代付 vs 用户自付的 d7 差（matched_factory_week_d0，mixed_factories）,method=matched_factory_week_d0;sample=mixed_factories;outcome=d7,ci_low
+q5_matched_d7_ci_high,0.004862,比例差,outputs/tables/q5_sponsorship_effect.csv,首笔代付 vs 用户自付的 d7 差（matched_factory_week_d0，mixed_factories）,method=matched_factory_week_d0;sample=mixed_factories;outcome=d7,ci_high
+q5_n_mixed_factories,8,个,outputs/tables/q5_sponsorship_effect.csv,代付比例 10%–90% 且两组各 ≥30 人的 factory 数,method=naive;sample=all_factories,n_mixed_factories
+q5_matched_share_treated_supported,0.874177,比例,outputs/tables/q5_sponsorship_effect.csv,精确匹配中找得到对照的代付账户比例（共同支撑）,method=matched_factory_week_d0;sample=mixed_factories;outcome=r30,share_treated_supported
+q5_top_att_weight_factory_weight,0.407209,比例,outputs/tables/q5_factory_weights.csv,匹配（按代付人数加权）中权重最大的 factory（0xd703aae79538628d27099b8c4f621be4ccd142d5）的权重,factory=0xd703aae79538628d27099b8c4f621be4ccd142d5,att_weight
+q5_top_att_weight_factory_diff,-0.152547,比例差,outputs/tables/q5_factory_weights.csv,匹配（按代付人数加权）中权重最大的 factory（0xd703aae79538628d27099b8c4f621be4ccd142d5）的内部 r30 差,factory=0xd703aae79538628d27099b8c4f621be4ccd142d5,diff
+q5_top_ols_weight_factory_weight,0.584545,比例,outputs/tables/q5_factory_weights.csv,回归（按 n·p·(1−p) 加权）中权重最大的 factory（0x4e1dcf7ad4e460cfd30791ccc4f9c8a4f820ec67）的权重,factory=0x4e1dcf7ad4e460cfd30791ccc4f9c8a4f820ec67,ols_weight
+q5_top_ols_weight_factory_diff,0.171736,比例差,outputs/tables/q5_factory_weights.csv,回归（按 n·p·(1−p) 加权）中权重最大的 factory（0x4e1dcf7ad4e460cfd30791ccc4f9c8a4f820ec67）的内部 r30 差,factory=0x4e1dcf7ad4e460cfd30791ccc4f9c8a4f820ec67,diff
+failure_rate_eoa_7702_v08_excl_bots,0.050789,比例,outputs/tables/sql_11_failure_rates.csv,UserOp 失败率（eoa_7702 | v0.8，剔除机器人）,dimension=class_x_ep;version=excl_bots;key=eoa_7702 | v0.8,failure_rate
+failure_rate_eoa_7702_v07_excl_bots,0.010546,比例,outputs/tables/sql_11_failure_rates.csv,UserOp 失败率（eoa_7702 | v0.7，剔除机器人）,dimension=class_x_ep;version=excl_bots;key=eoa_7702 | v0.7,failure_rate
+failure_rate_smart_new_v07_excl_bots,0.008632,比例,outputs/tables/sql_11_failure_rates.csv,UserOp 失败率（smart_new | v0.7，剔除机器人）,dimension=class_x_ep;version=excl_bots;key=smart_new | v0.7,failure_rate
+failure_rate_smart_new_v06_excl_bots,0.010768,比例,outputs/tables/sql_11_failure_rates.csv,UserOp 失败率（smart_new | v0.6，剔除机器人）,dimension=class_x_ep;version=excl_bots;key=smart_new | v0.6,failure_rate
+failure_rate_contract_pre_window_v07_excl_bots,0.013594,比例,outputs/tables/sql_11_failure_rates.csv,UserOp 失败率（contract_pre_window | v0.7，剔除机器人）,dimension=class_x_ep;version=excl_bots;key=contract_pre_window | v0.7,failure_rate
+failure_rate_existing_unverified_v07_excl_bots,0.007619,比例,outputs/tables/sql_11_failure_rates.csv,UserOp 失败率（existing_unverified | v0.7，剔除机器人）,dimension=class_x_ep;version=excl_bots;key=existing_unverified | v0.7,failure_rate
+failure_rate_no_paymaster,0.044567,比例,outputs/tables/sql_11_failure_rates.csv,不用 paymaster 的 UserOp 失败率（含机器人）,dimension=paymaster;version=raw;key=0x0000000000000000000000000000000000000000,failure_rate
+revert_top_reason_share_in_type,0.639558,比例,outputs/tables/sql_12_revert_reasons.csv,执行回滚原因第一名在 UserOperationRevertReason 中的占比,reason_type=UserOperationRevertReason;rank=1,share_in_type
+q7_n_bundlers,914,个,outputs/tables/q7_bundler_summary.csv,窗口内至少成功打包过一次的地址数,metric=n_bundlers,value
+q7_n_failed_only_addresses,32,个,outputs/tables/q7_bundler_summary.csv,只发过失败 handleOps 交易的地址数,metric=n_failed_only_addresses,value
+q7_n_failed_txs,3677,个,outputs/tables/q7_bundler_summary.csv,失败的 handleOps 交易数（含 failed_only 地址）,metric=n_failed_txs,value
+q7_hhi_bundler_address,107.414475,0–10000,outputs/tables/q7_bundler_summary.csv,按地址算的 bundler HHI（UserOp 笔数，0–10000）,metric=hhi_bundler_address,value
+q7_hhi_bundler_seq_fleet,2180.111739,0–10000,outputs/tables/q7_bundler_summary.csv,只把有佐证的顺序编号子簇合并成一个单位后的 HHI,metric=hhi_bundler_seq_fleet,value
+q7_hhi_bundler_cluster,3583.433878,0–10000,outputs/tables/q7_bundler_summary.csv,把同前缀地址全部合并成簇后的 HHI（上限，仅作提示）,metric=hhi_bundler_cluster,value
+q7_top10_address_share,0.18939,比例,outputs/tables/q7_bundler_summary.csv,前 10 个 bundler 地址的 UserOp 份额,metric=top10_address_share,value
+q7_top_cluster_n_addresses,126,个,outputs/tables/q7_bundler_summary.csv,最大簇（0x4337…）的地址数,metric=top_cluster_n_addresses,value
+q7_top_cluster_share,0.595023,比例,outputs/tables/q7_bundler_summary.csv,最大簇的 UserOp 份额,metric=top_cluster_share,value
+q7_top_cluster_profit_eth,-324.347739,ETH,outputs/tables/q7_bundler_summary.csv,最大簇的链上利润（ETH）,metric=top_cluster_profit_eth,value
+q7_top_cluster_profit_zero_fee_eth,-349.302927,ETH,outputs/tables/q7_bundler_summary.csv,最大簇在全部 bundler 垫付的打包上的链上利润,metric=top_cluster_profit_zero_fee_eth,value
+q7_top_cluster_median_top_paymaster_share,0.568124,比例,outputs/tables/q7_bundler_summary.csv,最大簇各地址'来自同一 paymaster 的 UserOp 占比'的中位数,metric=top_cluster_median_top_paymaster_share,value
+q7_top_cluster_n_distinct_top_paymaster,4,比例,outputs/tables/q7_bundler_summary.csv,最大簇各地址最常合作的 paymaster 有几种（越多越不像同一家）,metric=top_cluster_n_distinct_top_paymaster,value
+q7_top_cluster_seq_fleet_n_addresses,43,个,outputs/tables/q7_bundler_summary.csv,最大簇里顺序编号子簇的地址数,metric=top_cluster_seq_fleet_n_addresses,value
+q7_top_cluster_seq_fleet_share,0.461755,比例,outputs/tables/q7_bundler_summary.csv,顺序编号子簇的 UserOp 份额,metric=top_cluster_seq_fleet_share,value
+q7_top_cluster_seq_fleet_paymaster_agreement,0.976744,比例,outputs/tables/q7_bundler_summary.csv,顺序编号子簇里最常合作 paymaster 相同的地址比例,metric=top_cluster_seq_fleet_paymaster_agreement,value
+q7_share_bundlers_profitable,0.484683,比例,outputs/tables/q7_bundler_summary.csv,链上利润为正的 bundler 地址比例,metric=share_bundlers_profitable,value
+q7_share_userops_by_profitable_bundlers,0.426145,比例,outputs/tables/q7_bundler_summary.csv,链上利润为正的 bundler 打包的 UserOp 份额,metric=share_userops_by_profitable_bundlers,value
+q7_share_bundlers_single_paymaster,0.703501,比例,outputs/tables/q7_bundler_summary.csv,≥90% 的 UserOp 来自同一个 paymaster（含'无 paymaster'）的 bundler 地址比例,metric=share_bundlers_single_paymaster,value
+q7_profit_eth_total,-383.069184,ETH,outputs/tables/q7_bundler_summary.csv,全部地址链上利润合计（ETH，含失败交易）,metric=profit_eth_total,value
+q7_profit_usd_total,-889117.97,美元,outputs/tables/q7_bundler_summary.csv,全部地址链上利润合计（美元，按当日 ETH 价格）,metric=profit_usd_total,value
+q7_profit_paid_eth_total,115.906652,ETH,outputs/tables/q7_bundler_summary.csv,按打包类型拆分：每笔都付了 gas 的打包,metric=profit_paid_eth_total,value
+q7_profit_mixed_eth_total,-8.280668,ETH,outputs/tables/q7_bundler_summary.csv,按打包类型拆分：混合打包,metric=profit_mixed_eth_total,value
+q7_profit_zero_fee_eth_total,-489.84796,ETH,outputs/tables/q7_bundler_summary.csv,按打包类型拆分：全部 bundler 垫付的打包,metric=profit_zero_fee_eth_total,value
+q7_loss_failed_eth_total,-0.847208,ETH,outputs/tables/q7_bundler_summary.csv,按打包类型拆分：失败交易（只付手续费）,metric=loss_failed_eth_total,value

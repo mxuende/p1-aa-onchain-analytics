@@ -1,0 +1,7 @@
+account_class,n_accounts,n_bots,share_bots,n_burst,n_high_freq,n_metronome
+eoa_7702,826318,11134,0.013474,11086,40,8
+smart_new,180858,79001,0.436812,78993,8,0
+existing_unverified,87989,33,0.000375,0,26,7
+contract_pre_window,31565,13,0.000412,0,13,0
+contract_no_deploy_event,3685,8,0.002171,0,8,0
+ALL,1130415,90189,0.079784,90079,95,15

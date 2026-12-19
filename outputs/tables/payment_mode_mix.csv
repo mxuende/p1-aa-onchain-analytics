@@ -1,0 +1,6 @@
+payment_mode,match_rule,n_userops,share
+token_paid,sender_to_designated_receiver,1913786,0.36754622593061625
+bundler_sponsored,,1465385,0.28142996462788217
+sponsored,,1264856,0.24291799038434578
+self_paid,,433907,0.08333266115170448
+token_paid,sender_to_paymaster,128992,0.024773157905451315

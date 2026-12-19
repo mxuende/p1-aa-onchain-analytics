@@ -1,0 +1,9 @@
+paymaster_type,confidence,n_paymasters,n_userops
+token_paid,medium,4,1801261.0
+sponsored,high,35,775192.0
+mixed,medium,7,590261.0
+token_paid,high,6,137216.0
+sponsored,low,89,1846.0
+mixed,high,2,1156.0
+token_paid,low,16,512.0
+mixed,low,6,190.0

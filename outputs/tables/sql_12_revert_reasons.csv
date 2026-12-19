@@ -1,0 +1,13 @@
+reason_type,rank,reason,n,share_in_type,share_all
+UserOperationRevertReason,1,custom 0x5a154675,39808,0.639558,0.523865
+UserOperationRevertReason,2,custom 0xd4a7b93f,4783,0.076844,0.062943
+UserOperationRevertReason,3,Min return not reached,2127,0.034173,0.027991
+UserOperationRevertReason,4,custom 0x97a6f3b9,1745,0.028035,0.022964
+UserOperationRevertReason,5,custom 0xa5fa8d2b,1496,0.024035,0.019687
+UserOperationRevertReason,6,Insufficient output,848,0.013624,0.01116
+UserOperationRevertReason,7,ERC20: transfer amount exceeds balance,824,0.013238,0.010844
+UserOperationRevertReason,8,Call failed,727,0.01168,0.009567
+UserOperationRevertReason,9,custom 0xcd21db4f,617,0.009913,0.00812
+UserOperationRevertReason,10,custom 0x10fda3e1,566,0.009093,0.007448
+UserOperationRevertReason,11,其他,8702,0.139807,0.114517
+PostOpRevertReason,1,custom 0xad7954bc,13746,1,0.180895
